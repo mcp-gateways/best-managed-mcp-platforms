@@ -2,7 +2,7 @@
 
 A managed MCP platform is a platform for deploying and hosting MCP servers without managing infrastructure: the vendor runs the servers, serves them to AI clients over the network, signs clients in, keeps the secrets the servers need and logs their calls. Some platforms run MCP server code you bring, and others host a catalog of ready servers for common apps. This list compares managed MCP infrastructure tools for developer teams.
 
-> **Disclosure:** maintained by Jimmy Pal, who works at a marketing agency with clients among the companies named here. Products are chosen by the tests below, their order is the maintainer's choice, and every claim links to its source. Corrections are welcome as issues.
+> **Disclosure:** maintained by a team whose clients include some of the companies named here. Products are chosen by the tests below, their order is the maintainers' choice, and every claim links to its source. Corrections are welcome as issues.
 
 This list covers products that run MCP servers on the vendor's infrastructure; the [hub](https://github.com/mcp-gateways/awesome-enterprise-mcp) lists more MCP tools, and the [guide](https://github.com/mcp-gateways/mcp-gateway) explains MCP gateways, which sit in front of servers you run yourself.
 
