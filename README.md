@@ -8,15 +8,15 @@ This list covers products that run MCP servers on the vendor's infrastructure; t
 
 ## Contents
 
-- [How these were selected](#how-these-were-selected)
-- [Comparison](#comparison)
-- [Commercial](#commercial)
-- [How to choose](#how-to-choose)
+- [How these managed MCP platforms were selected](#how-these-managed-mcp-platforms-were-selected)
+- [Managed MCP platform comparison](#managed-mcp-platform-comparison)
+- [Commercial managed MCP platforms](#commercial-managed-mcp-platforms)
+- [How to choose a managed MCP platform](#how-to-choose-a-managed-mcp-platform)
 - [What this list leaves out](#what-this-list-leaves-out)
 - [Related guides](#related-guides)
 - [License](#license)
 
-## How these were selected
+## How these managed MCP platforms were selected
 
 1. **Hosts MCP servers for you.** The vendor's docs show it runs your MCP servers, or a catalog of ready servers, on its own infrastructure, so you run no servers. Hosting that the vendor limits to local development, testing or preview deployments does not count.
 2. **Serves remote MCP.** Clients reach each hosted server by URL, over Streamable HTTP or SSE. When the vendor shows a remote URL without naming the transport, the Transport column says so.
@@ -25,7 +25,7 @@ This list covers products that run MCP servers on the vendor's infrastructure; t
 5. **Logs for each server.** The docs describe logs of calls that can be viewed or filtered per server or connector.
 6. **Available to buy.** At least one plan has self-serve sign-up or published pricing; for open source, at least 1,000 GitHub stars and a commit in the last 6 months. A product with both a commercial offering and an open source edition passes if either one does. A feature in a sales-led tier counts, and the entry names the tier. Early access, invite-only and waitlist features do not count.
 
-## Comparison
+## Managed MCP platform comparison
 
 | Product | License | Deploy from | Transport | Client authentication | Secrets | Scaling | Logs |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -47,7 +47,7 @@ This list covers products that run MCP servers on the vendor's infrastructure; t
 
 Details reflect each product's documentation in December 2026; confirm current capabilities before choosing.
 
-## Commercial
+## Commercial managed MCP platforms
 
 ### Mintive
 
@@ -214,7 +214,7 @@ Sources: [License](https://www.workato.com/pricing#:~:text=AI%2FMCP%20Gateway), 
 
 Sources: [License](https://zapier.com/pricing#:~:text=Free%20forever), [Deploy from](https://docs.zapier.com/mcp/home#what-is-zapier-mcp), [Transport](https://docs.zapier.com/mcp/overview/how-connections-work#supported-transport), [Client authentication](https://docs.zapier.com/mcp/manage/security#identity-and-authentication), [Secrets](https://docs.zapier.com/mcp/manage/security#:~:text=Users%20can%20only%20use%20app%20connections%20that%20they%20own), [Logs](https://docs.zapier.com/mcp/overview/how-servers-work#what-a-server-contains)
 
-## How to choose
+## How to choose a managed MCP platform
 
 | If you need | Consider |
 | --- | --- |
@@ -240,6 +240,9 @@ Sources: [License](https://zapier.com/pricing#:~:text=Free%20forever), [Deploy f
 ## Related guides
 
 - [What is an MCP gateway?](https://github.com/mcp-gateways/mcp-gateway)
+- [How to host a remote MCP server](https://github.com/mcp-gateways/mcp-server-hosting)
+- [Awesome Free MCP Hosting](https://github.com/mcp-gateways/awesome-free-mcp-hosting)
+- [How MCP authorization works](https://github.com/mcp-gateways/mcp-authorization)
 - [Awesome Enterprise MCP](https://github.com/mcp-gateways/awesome-enterprise-mcp)
 - [Best Enterprise MCP Gateways](https://github.com/mcp-gateways/best-enterprise-mcp-gateways)
 - [Best Enterprise Agent Gateways](https://github.com/mcp-gateways/best-enterprise-agent-gateways)
